@@ -34,7 +34,7 @@ def save_config(data: dict):
 _cfg = load_config()
 
 # ===== CONFIG =====
-OWNER_IDS = [1418784476196110359]
+OWNER_IDS = [] # ===== อย่าลืมใส่ไอดีdiscordใน[]ของเจ้าของถ้าเอาไป =====
 SYSTEM_ENABLED = True
 LOG_CHANNEL_ID: int | None = _cfg.get("log_channel_id")
 
